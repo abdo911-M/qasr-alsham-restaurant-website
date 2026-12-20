@@ -5,6 +5,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project site is served under /<repo-name>/
+    base: '/qasr-alsham-restaurant-website/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
