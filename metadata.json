@@ -1,0 +1,6 @@
+{
+  "name": "قصر الريحان | مطعم راقٍ في المدينة المنورة",
+  "description": "نموذج موقع فاخر لمطعم قصر الريحان في المدينة المنورة - مشويات وطواجن وأطباق شرقية بطابع عائلي مميز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
